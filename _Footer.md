@@ -1,1 +1,1 @@
-&copy kahla
+kahla bot server
